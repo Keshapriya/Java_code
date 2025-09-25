@@ -1,0 +1,10 @@
+package com.rc.hashmap;
+import java.util.TreeMap;
+
+public class TreeMap {
+public static void main(String[] args) {
+	TreeMap<Long,String> t1=new TreeMap<>();
+	t1.put("hchchc","djhgvd");
+	
+	}
+}

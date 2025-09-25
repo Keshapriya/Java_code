@@ -1,0 +1,17 @@
+package Hierarchical_Inheritance;
+
+public class Civil extends Dept{
+Double CVdeptfee;
+
+public Civil(Double examFee, Double cVdeptfee) {
+	super(examFee);
+	CVdeptfee = cVdeptfee;
+}
+@Override
+public String toString() {
+	return "Civil [CVdeptfee=" + CVdeptfee + "]";
+}
+public void conductSurveyLab() {
+	System.out.println("Survey Lab...");
+}
+}

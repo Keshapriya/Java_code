@@ -1,0 +1,8 @@
+package com.rc.string_prgms;
+
+public class char_string {
+public static void main(String[] args) {
+	String str;
+	
+}
+}

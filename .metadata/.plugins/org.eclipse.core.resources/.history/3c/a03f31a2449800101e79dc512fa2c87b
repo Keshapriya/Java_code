@@ -1,0 +1,6 @@
+package Hierarchical_Inheritance;
+
+public class Mechanical extends Dept {
+Double Mdpt;
+
+}

@@ -1,0 +1,48 @@
+package com.rc.prgms;
+
+import java.util.HashSet;
+
+public class substring_prime_nos {
+	static void permute(char[] arr,boolean[] rs,StringBuilder sb,HashSet<Integer> prms) {
+		if(sb.length()==arr.length) {
+			if(sb.charAt(0)=='0')
+				return;
+			int x=Integer.parseInt(sb.toString());
+			if(isPrime(x))
+				prms.add(x);
+		}
+		else {
+			for(int i=0;i<arr.length;i++) {
+				if(!rs[i]) {
+					rs[i]=true;
+					sb.append(arr[i]);
+					permute(arr,rs,sb,prms);
+					sb.deleteCharAt(sb.length()-1);
+					rs[i]=false;
+				}
+		      }
+	        }
+	    }
+	static boolean isPrime(int n) {
+		if(n<=1)
+			return false;
+		if(n%2==0)
+			return n==2;
+		if(n%3==0)
+			return n==3;
+		for(int i=5;i*i<=n;i=+6) {
+			if(n%i==0||n%(i+2)==0)
+				return false;	
+		}
+		return true;
+	}
+	public static void main(String[] args) {
+		String st="1723";
+		int l=2;
+		HashSet<Integer> primes=new HashSet<Integer>();
+		for(int i=0;i+1<=st.length();i++) {
+			permute(st.substring(i,i+1).toCharArray(),new boolean[l],new StringBuilder(),primes);
+		}
+		System.out.println(primes);
+		}
+	}

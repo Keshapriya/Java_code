@@ -1,0 +1,11 @@
+package Doubly;
+
+public class MainDblyLnkdLst {
+ public static void main(String[]args) {
+	 DblyLnkdList d=new DblyLnkdList();
+	 d.add(20);
+	 d.add();
+	 
+ }
+ 
+}

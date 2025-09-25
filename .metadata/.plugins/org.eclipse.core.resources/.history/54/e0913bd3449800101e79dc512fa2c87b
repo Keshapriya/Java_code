@@ -1,0 +1,15 @@
+package Hierarchical_Inheritance;
+
+public class Mechanical extends Dept {
+Double Mdpt;
+
+public Mechanical(Double examFee, Double mdpt) {
+	super(examFee);
+	Mdpt = mdpt;
+}
+
+}
+public void conductCNCLab{
+	System.out.println("CNC Lab...");
+}
+
